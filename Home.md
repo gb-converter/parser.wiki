@@ -1,13 +1,13 @@
 ### Parser scheduled job setup instruction on linux system:
 
-root - Os system superuser
+**root **- Os system superuser
 
-gb - regular os uer
+**gb **- regular os uer
 
 
 Create shell script to execute parser program with proper venv:
 
-gb@server:/home/gb# vim parser.sh
+_gb@server:/home/gb# vim parser.sh_
 
 ***
 `#!/bin/bash`
@@ -20,12 +20,12 @@ gb@server:/home/gb# vim parser.sh
 
 Set executable bit on sh file:
 
-gb@server:/home/gb# chmod +x parser.sh
+_gb@server:/home/gb# chmod +x parser.sh_
 
 
 Create systemd service unit which will execute parser.sh script
 
-root@server:~# systemctl edit --full --force parser.timer
+_root@server:~# systemctl edit --full --force parser.timer_
 
 ***
 
@@ -58,7 +58,8 @@ root@server:~# systemctl edit --full --force parser.timer
 
 Create systemd timer unit which will call parser.service daily and on boot
 
-root@server:~# systemctl edit --full --force parser.service
+_root@server:~# systemctl edit --full --force parser.service_
+
 
 ***
 
@@ -84,15 +85,15 @@ root@server:~# systemctl edit --full --force parser.service
 
 Inform systemd about changes:
 
-root@server:~# systemctl daemon-reload
+_root@server:~# systemctl daemon-reload_
 
 Activate timer unit:
 
-root@server:~# systemctl start parser.timer
+_root@server:~# systemctl start parser.timer_
 
 
 To check that service unit actually works, execute:
 
-root@server:~# systemctl start parser.service
+_root@server:~# systemctl start parser.service_
 
 and check file data json in /home/gb/
