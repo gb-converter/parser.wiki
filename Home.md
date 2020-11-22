@@ -30,17 +30,27 @@ root@server:~# systemctl edit --full --force parser.timer
 ***
 
 `[Unit]`
+
 `Description=Currency rates parser`
 
+
 `[Service]`
+
 `Type=oneshot`
+
 `ExecStart=+/home/gb/parser.sh`
+
 `User=gb`
+
 `Group=gb`
+
 `WorkingDirectory=/home/gb/`
 
+
 `[Install]`
+
 `WantedBy=multi-user.target`
+
 
 ***
 
@@ -53,15 +63,23 @@ root@server:~# systemctl edit --full --force parser.service
 ***
 
 `[Unit]`
+
 `Description=Run parser on boot and daily`
 
+
 `[Timer]`
+
 `OnBootSec=15min`
+
 `OnUnitActivateSec=1d`
 
+
 `[Install]`
+
 `WantedBy=timers.target`
+
 ***
+
 
 
 Inform systemd about changes:
