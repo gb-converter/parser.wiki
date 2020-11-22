@@ -5,7 +5,7 @@
 **gb** - regular os uer
 
   
-Create shell script to execute parser program with proper venv:
+**Create shell script to execute parser program with proper venv:**
 
 _gb@server:/home/gb# vim parser.sh_
 
@@ -18,12 +18,12 @@ _gb@server:/home/gb# vim parser.sh_
 ***
 
   
-Set executable bit on sh file:
+**Set executable bit on sh file:**
 
 _gb@server:/home/gb# chmod +x parser.sh_
 
   
-Create systemd service unit which will execute parser.sh script
+**Create systemd service unit which will execute parser.sh script:**
 
 _root@server:~# systemctl edit --full --force parser.timer_
 
@@ -56,7 +56,7 @@ _root@server:~# systemctl edit --full --force parser.timer_
 
 
   
-Create systemd timer unit which will call parser.service daily and on boot
+**Create systemd timer unit which will call parser.service daily and on boot:**
 
 _root@server:~# systemctl edit --full --force parser.service_
 
@@ -83,16 +83,16 @@ _root@server:~# systemctl edit --full --force parser.service_
 
 
   
-Inform systemd about changes:
+**Inform systemd about changes:**
 
 _root@server:~# systemctl daemon-reload_
 
-Activate timer unit:
+**Activate timer unit:**
 
 _root@server:~# systemctl start parser.timer_
 
   
-To check that service unit actually works, execute:
+**To check that service unit actually works, execute:**
 
 _root@server:~# systemctl start parser.service_
 
