@@ -25,7 +25,7 @@ _gb@server:/home/gb# chmod +x parser.sh_
   
 **Create systemd service unit which will execute parser.sh script:**
 
-_root@server:~# systemctl edit --full --force parser.timer_
+_root@server:~# systemctl edit --full --force parser.service_
 
 ***
 
@@ -58,7 +58,7 @@ _root@server:~# systemctl edit --full --force parser.timer_
   
 **Create systemd timer unit which will call parser.service daily and on boot:**
 
-_root@server:~# systemctl edit --full --force parser.service_
+_root@server:~# systemctl edit --full --force parser.timer_
 
 
 ***
