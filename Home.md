@@ -13,7 +13,8 @@ _gb@server:/home/gb# vim parser.sh_
 `#!/bin/bash`
 
 `source $HOME/venv/bin/activate`
-`python $HOME/parser/main.py`
+
+`python $HOME/parser/main.py --path /path/to/website`
 
 ***
 
