@@ -14,7 +14,7 @@ _gb@server:/home/gb# vim parser.sh_
 
 `source $HOME/venv/bin/activate`
 
-`python $HOME/parser/main.py --path /path/to/website`
+`python $HOME/parser/main.py --path /path/to/website_pr_root`
 
 ***
 
