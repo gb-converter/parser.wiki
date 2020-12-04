@@ -73,7 +73,7 @@ _root@server:~# systemctl edit --full --force parser.timer_
 
 `OnBootSec=15min`
 
-`OnUnitActivateSec=1d`
+`OnUnitActiveSec=1d`
 
   
 `[Install]`
